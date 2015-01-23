@@ -5,3 +5,6 @@ GlobalGameJam2015 8班のプロジェクトです
     - [[巨人の目線ゲー（手乗りUnityちゃんを運ぶ）]]
 * 個人メモ
     - [[くすは個人メモ]]
+
+
+[作るゲームとルールまとめ](https://github.com/dj-kusuha/Wagyu/wiki/8%E7%8F%AD%E3%81%8C%E4%BD%9C%E3%82%8B%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%BE%E3%81%A8%E3%82%81)
